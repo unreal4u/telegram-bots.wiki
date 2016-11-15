@@ -4,8 +4,16 @@ The UptimeMonitorBot is still in active development, but will inform you ASAP if
 
 - Open a new chat window to [UptimeMonitorBot](https://telegram.me/UptimeMonitorBot).
 
+# Interpretation of output
+
+No output yet available
+
 # Available commands
 
 The following list of commands are enabled for this bot:
 
 - `/start`: Does nothing (yet)
+
+# Future plans
+
+- Everything
