@@ -1,3 +1,5 @@
+This bot will give you accurate information about the time and offset of a certain timezone for the selected location (works on phone only) or the given timezone identifier.
+
 # General usage
 
 - Open a new chat window to [TheTimeBot](https://telegram.me/TheTimeBot).
