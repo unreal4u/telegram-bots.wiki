@@ -29,6 +29,7 @@ The following list of commands are enabled for this bot:
 # Future plans
 
 - Full integration with UptimeRobot.com's API. Right now, it is just a listener to events.
+- More integration to other platforms that offer the same kind of service.
 
 # Is your bot also monitored for downtime?
 
