@@ -3,7 +3,7 @@ The UptimeMonitorBot is still in active development, but will inform you ASAP if
 # General usage
 
 - Open a new chat window to [UptimeMonitorBot](https://telegram.me/UptimeMonitorBot).
-- Create a (free) account at [uptimerobot.com](https://uptimerobot.com/). More information about that (with step-by-step indications) on this wiki page.
+- Create a (free) account at [uptimerobot.com](https://uptimerobot.com/). More information about that (with step-by-step indications) [on this wiki page](https://github.com/unreal4u/telegram-bots/wiki/UptimeMonitorBot:-Creating-and-configuring-an-account-at-uptimerobot.com).
 
 # Interpretation of output
 
@@ -13,7 +13,8 @@ The important bits of information are always displayed in a bold font. A typical
 
 ![Preview of notifications](https://github.com/unreal4u/telegram-bots/blob/robustBotImplementations/media/notifications-preview.png)
 
-The text itself is pretty self-explanatory. A reason however is not always available, depending on what's wrong on your network.
+The only caveat is that a reason may not always be available, depending on what's wrong on your network.
+The output may differ slightly from the above screenshot, but the text and intent itself should remain pretty self-explanatory.
 
 # Available commands
 
