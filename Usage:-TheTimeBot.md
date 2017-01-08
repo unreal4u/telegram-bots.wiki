@@ -14,7 +14,7 @@ If everything is ok, the bot will give you an answer in the line of:
 
 `The date & time in America/Santiago is now Nov 14, 2016 10:05:57 PM; Offset: -3 hours`
 
-This string gives away several pieces of information. The first one is that is has recognized a valid timezone, in the example known as "America/Santiago". It will then display the current time in that timezone, and lastly, what the offset according to UTC is. In case of Santiago de Chile in the example, the offset is -3 hours, which means that if you rest 3 hours from the UTC time, you will get the current time in Santiago de Chile.
+This string gives away several pieces of information. The first one is that is has recognized a valid timezone, in the example known as "America/Santiago". It will then display **the current time** in that timezone, and lastly, what the offset according to UTC is. In case of Santiago de Chile in the example, the offset is -3 hours, which means that if you rest 3 hours from the UTC time, you will get the current time in Santiago de Chile.
 
 # Available commands
 
