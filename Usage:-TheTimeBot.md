@@ -3,9 +3,9 @@ This bot will give you accurate information about the time and offset of a certa
 # General usage
 
 - Open a new chat window to [TheTimeBot](https://telegram.me/TheTimeBot).
-- Fill in the command `/get_time_for_timezone [TIMEZONE-IDENTIFIER]` where `[TIMEZONE-IDENTIFIER]` is [one of the following](http://php.net/manual/en/timezones.php). Examples:
-    - `/get_time_for_timezone Europe/Amsterdam` to get the timezone information for Amsterdam, the Netherlands
-    - `/get_time_for_timezone America/Santiago` to get the timezone information for Santiago, Chile.
+- Fill in the command `/get [TIMEZONE-IDENTIFIER]` where `[TIMEZONE-IDENTIFIER]` is [one of the following](http://php.net/manual/en/timezones.php). Examples:
+    - `/get Europe/Amsterdam` to get the timezone information for Amsterdam, the Netherlands
+    - `/get America/Santiago` to get the timezone information for Santiago, Chile.
 - If you are on your phone, you can also send a location.
 
 # Interpretation of output
@@ -23,6 +23,7 @@ The following list of commands are enabled for this bot:
 - `/start`: General instructions
 - `/help`: Alias of `/start`
 - `/get_time_for_timezone [TIMEZONE-IDENTIFIER]`: Gets the timezone information for the given timezone id
+- `/get`: Alias of `/get_time_for_timezone`
 
 # Future plans
 
