@@ -9,5 +9,5 @@ I have 3 bots for now, each with its own purpose:
 # Current status:
 
 - `unreal4uBot`: In eternal development.
-- `TheTimeBot`: Stable state. It will return accurate information about a timezone.
+- `TheTimeBot`: Stable state.
 - `UptimeMonitorBot`: Stable state.
